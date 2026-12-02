@@ -1,0 +1,54 @@
+[*]
+[*] GTKWave save file for core_tb.vcd
+[*]
+[timestart] 0
+[size] 1600 900
+[pos] -1 -1
+*-4.0 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] core_tb.
+@28
+core_tb.clk
+core_tb.reset
+@22
+#{kij} core_tb.kij[31:0]
+@200
+-XMEM
+@28
+core_tb.CEN_xmem
+core_tb.WEN_xmem
+@22
+core_tb.A_xmem[10:0]
+core_tb.D_xmem[31:0]
+@200
+-L0 / PE control
+@28
+core_tb.l0_wr
+core_tb.l0_rd
+core_tb.load
+core_tb.execute
+@200
+-OFIFO / PMEM
+@28
+core_tb.ofifo_valid
+core_tb.ofifo_rd
+core_tb.CEN_pmem
+core_tb.WEN_pmem
+core_tb.pmem_wsel
+@22
+core_tb.A_pmem[10:0]
+@200
+-SFP
+@28
+core_tb.acc
+core_tb.relu
+@22
+core_tb.sfp_out[127:0]
+core_tb.i[31:0]
+@200
+-Errors
+@22
+core_tb.psum_error[31:0]
+core_tb.out_error[31:0]
+core_tb.error[31:0]
+[pattern_trace] 1
+[pattern_trace] 0
