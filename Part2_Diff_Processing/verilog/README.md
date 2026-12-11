@@ -1,6 +1,6 @@
 # Part2_Diff_Processing/verilog
 
-- Every design file, including unchanged ones such as the SRAM models. This part must compile without any files from `Part1_Vanilla`.
-- `core_tb.v`: the testbench for this part. It is different from the `Part1_Vanilla` testbench.
-
-Every file in this folder must be listed in `../sim/filelist`.
+- `core_part2.v`: top (corelet + XMEM + PMEM + YMEM).
+- `corelet_part2.v`, `sfp_part2.v`: Part 2 corelet and SFP.
+- Other files: as in Part 1.
+- `core_tb.v`: Part 2 testbench.

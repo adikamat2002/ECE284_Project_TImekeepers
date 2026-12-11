@@ -1,8 +1,5 @@
 # alpha3_requant/software
 
-The software part of this alpha, if it has one:
-
-- Your notebook (`.ipynb`) and the same notebook exported to PDF, with all cell outputs visible.
-- Any other files it needs, such as modified `.py` files.
-
-Delete this folder if your alpha is hardware only.
+- `VGGNet16_DV_executed.ipynb` (+ PDF): the RTL vs PyTorch check.
+- `core_tb_dv.v`: the testbench the notebook uses.
+- `models/`: model code.
