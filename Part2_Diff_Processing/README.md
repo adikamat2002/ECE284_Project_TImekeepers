@@ -45,4 +45,4 @@ Put the accuracy analysis (see `sim/README.md`) in your report in `Part4_docs`.
 
 - ΔXi is computed in Python (`sim/part2.py gen`, emulating the host), not in RTL. The testbench reads the precomputed nibble and delta files.
 - Passes / cycles: differential 720 passes, 112,062 cycles; conventional 1,152 passes, 159,438 cycles. One simulation runs both methods on the same hardware (differential first, then conventional) and prints both summaries and the comparison.
-- File names: `act_t<tile>_x<i>h.txt` / `act_t<tile>_x<i>l.txt` (high/low nibbles), `act_t<tile>_d<i>.txt` (ΔXi), `y_diff.txt` (expected Y, differential), `y_ref.txt` (expected Y, conventional), `input/X0.txt` to `input/X3.txt` (frames), `weight_itile0_otile0_kij*.txt` (W).
+- File names: `act_t<tile>_x<i>h.txt` / `act_t<tile>_x<i>l.txt` (high/low nibbles), `act_t<tile>_d<i>.txt` (ΔXi), `y_diff.txt` (expected Y, differential), `y_ref.txt` (expected Y, conventional), `psum_t<tile>_diff.txt` / `psum_t<tile>_conv.txt` (expected PMEM psums of each tile, checked for both methods; written by `part2.py gen --psum`), `input/X0.txt` to `input/X3.txt` (frames), `weight_itile0_otile0_kij*.txt` (W).
