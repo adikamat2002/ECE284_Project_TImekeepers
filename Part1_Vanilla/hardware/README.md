@@ -6,8 +6,8 @@
 Run from `sim/`:
 
 ```
-iveri filelist
-irun
+iverilog -c filelist -o compiled
+vvp compiled
 ```
 
 For zero-weight gating, set `parameter arch = 1` at the top of `core_tb.v`.

@@ -8,4 +8,4 @@
 
 Zero-weight gating has no folder: set `parameter arch = 1` in the `core_tb.v` of `Part1_Vanilla/hardware` or `alpha2_tiling/hardware`.
 
-Run any hardware alpha from its `hardware/sim/` folder with `iveri filelist` and `irun`.
+Run any hardware alpha from its `hardware/sim/` folder with `iverilog -c filelist -o compiled` and `vvp compiled`.
